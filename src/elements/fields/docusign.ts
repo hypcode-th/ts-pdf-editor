@@ -37,6 +37,7 @@ export interface DocuSignTabData {
   anchorYOffset?: number;
   caption?: string;
   isSealSignTab?: boolean;
+  pageNumber?: string;
   recipientId?: string;
   recipientIdGuid?: string;
   scaleValue?: number;
