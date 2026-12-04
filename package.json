@@ -34,6 +34,7 @@
   },
   "devDependencies": {
     "@types/jest": "^27.5.1",
+    "@types/node": "^20.11.16",
     "fs": "^0.0.1-security",
     "jest": "^28.1.0",
     "prettier": "^2.6.2",
@@ -56,10 +57,12 @@
     "ts-md5": "^1.2.11"
   },
   "resolutions": {
-    "moment": "^2.31.0"
+    "moment": "^2.31.0",
+    "@types/node": "^20.11.16"
   },
   "overrides": {
-    "moment": "^2.31.0"
+    "moment": "^2.31.0",
+    "@types/node": "^20.11.16"
   },
   "directories": {
     "lib": "lib"
